@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata modelVersion="1.1.0">
+  <groupId>dev.jorel</groupId>
+  <artifactId>commandapi</artifactId>
+  <versioning>
+    <lastUpdated>20251214214802</lastUpdated>
+    <snapshot>
+      <timestamp>20251214.214802</timestamp>
+      <buildNumber>23</buildNumber>
+    </snapshot>
+    <snapshotVersions>
+      <snapshotVersion>
+        <extension>pom</extension>
+        <value>11.0.1-20251214.214802-23</value>
+        <updated>20251214214802</updated>
+      </snapshotVersion>
+    </snapshotVersions>
+  </versioning>
+  <version>11.0.1-SNAPSHOT</version>
+</metadata>
